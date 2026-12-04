@@ -15,11 +15,19 @@ https://blazor.syncfusion.com/documentation/in-place-editor/how-to/disable-edit-
 
 ## Prerequisites
 
-* Visual Studio 2022
+* [Visual Studio 2022 (17.14 or later)](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+* [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
 ## How to run the project
 
 * Checkout this repository in your local disk.
-* Open the solution file using the Visual Studio 2022 / Visual Studio Code.
-* Restore the NuGet packages by rebuilding the solution.
+* Open the `CustomizingInPlaceEditor.csproj` project in Visual Studio / Visual Studio Code, or run `dotnet restore` and `dotnet run` from the repository folder.
 * Run the project.
+
+## Expected output
+
+The home page shows the label "Enter your name :" next to a Syncfusion Blazor In-Place Editor holding the value "Andrew", shown in red, 18px text with a green dotted underline. Editing is disabled (`Disabled` is set), and the Save and Cancel buttons are hidden (`ShowButtons="false"`). The editor uses a `SfTextBox` as its edit control.
+
+## Dependencies
+
+No extra setup is needed beyond the .NET 10 SDK and NuGet access to restore the `Syncfusion.Blazor.InPlaceEditor` and `Syncfusion.Blazor.Themes` packages. Newer Syncfusion Blazor versions need a license key, so register one if a license banner appears.
