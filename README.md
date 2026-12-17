@@ -4,7 +4,7 @@
 
 This sample demonstrates how to customize the Syncfusion [Blazor In-Place Editor](https://www.syncfusion.com/blazor-components/blazor-in-place-editor) component. It shows how to style the displayed value, customize the Save and Cancel buttons, hide the buttons, and disable the editing mode.
 
-The project is a standalone Blazor WebAssembly application that targets .NET 10.
+The project is implemented as a standalone Blazor WebAssembly application.
 
 ## Key Features
 
@@ -21,12 +21,12 @@ The project is a standalone Blazor WebAssembly application that targets .NET 10.
 
 ## Prerequisites
 
-- [Visual Studio 2022 (17.14 or later)](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/), or [Visual Studio Code](https://code.visualstudio.com/) with the C# Dev Kit extension
 - [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
 2. Open the `CustomizingInPlaceEditor.csproj` project.
@@ -39,7 +39,7 @@ The project is a standalone Blazor WebAssembly application that targets .NET 10.
 1. Clone or download this repository.
 2. Open the repository folder in Visual Studio Code.
 3. Open the integrated terminal.
-4. Navigate to the project directory.
+4. Restore and run the project from the repository root.
 
 ```bash
 dotnet restore
@@ -50,18 +50,15 @@ dotnet run
 
 ## Project Structure
 
-- `Pages/Home.razor` — Primary sample page demonstrating the customized `SfInPlaceEditor`.
-- `Pages/Weather.razor` — Weather forecast page that reads `wwwroot/sample-data/weather.json`.
-- `Layout/` — Main layout and navigation menu.
-- `Program.cs` — Application startup and Syncfusion service registration.
+- `Pages/Home.razor` - Primary sample page demonstrating the customized `SfInPlaceEditor`.
+- `Pages/Weather.razor` - Weather forecast page that reads `wwwroot/sample-data/weather.json`.
 
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Online demo: https://blazor.syncfusion.com/demos/in-place-editor/overview?theme=bootstrap5
-- Documentation: [Buttons](https://blazor.syncfusion.com/documentation/in-place-editor/buttons), [Style](https://blazor.syncfusion.com/documentation/in-place-editor/style), [Disable edit mode](https://blazor.syncfusion.com/documentation/in-place-editor/how-to/disable-edit-mode)
+- Refer to the Syncfusion In-Place Editor documentation: https://blazor.syncfusion.com/documentation/in-place-editor/getting-started
 
 ## License
 
-This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications. Newer Syncfusion Blazor versions require a license key, so register one if a license banner appears.
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
